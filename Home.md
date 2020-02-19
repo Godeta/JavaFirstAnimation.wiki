@@ -2,8 +2,8 @@
 
 Brief summary : 
 
-- What to expect in the end
+- What to expect in the end : 
 
-- Next changes to do
+- Next changes to do :
 
-- A little bit about me
+- A little bit about me :
