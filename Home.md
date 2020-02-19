@@ -6,4 +6,4 @@ Brief summary :
 
 - Next changes to do : [there](https://github.com/Godeta/JavaFirstAnimation/wiki/Next-changes-to-do)
 
-- A little bit about me :
+- A little bit about me : [there](https://github.com/Godeta/JavaFirstAnimation/wiki/_new)
