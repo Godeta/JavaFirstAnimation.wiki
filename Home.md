@@ -2,7 +2,7 @@
 
 Brief summary : 
 
-- What to expect in the end : 
+- What to expect in the end : [there](https://github.com/Godeta/JavaFirstAnimation/wiki/What-to-expect)
 
 - Next changes to do :
 
