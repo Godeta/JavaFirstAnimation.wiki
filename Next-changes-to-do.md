@@ -4,3 +4,10 @@ Right now, the _19th of February 2020_, here are the next changes in process :
 - adding sounds
 - starting the menu
 
+--------------------------------------------------------------------------------------------------------------------
+Right now, the _21th of February 2020_, here are the next changes in process :
+
+- adding animation effects
+- adding characters
+- starting the menu
+
