@@ -20,3 +20,13 @@ Right now, the _22th of February 2020_, here are the next changes in process :
 - adding text effects
 - pursuing the lyrics part
 
+--------------------------------------------------------------------------------------------------------------------
+Right now, the _23th of February 2020_, here are the next changes in process :
+
+- adding animation effects -> in process
+- adding characters
+- starting the menu
+- adding text effects -> in process
+- pursuing the lyrics part
+- adding QTE mode
+
